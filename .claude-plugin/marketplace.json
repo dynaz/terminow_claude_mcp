@@ -1,0 +1,14 @@
+{
+  "name": "terminow",
+  "description": "TermiNow integrations for Claude Code",
+  "owner": {
+    "name": "TermiNow"
+  },
+  "plugins": [
+    {
+      "name": "terminow-mcp",
+      "source": "./plugins/terminow-mcp",
+      "description": "Connect Claude to explicitly shared TermiNow sessions through the existing OAuth MCP relay."
+    }
+  ]
+}
