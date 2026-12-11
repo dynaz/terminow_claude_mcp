@@ -1,0 +1,16 @@
+{
+  "name": "terminow-mcp",
+  "version": "1.0.0",
+  "description": "Connect Claude to explicitly shared TermiNow sessions through the existing OAuth MCP relay.",
+  "author": {
+    "name": "TermiNow"
+  },
+  "homepage": "https://terminow.online",
+  "repository": "https://github.com/dynaz/terminow_claude_mcp",
+  "mcpServers": {
+    "terminow": {
+      "type": "http",
+      "url": "https://mcp.terminow.online/mcp"
+    }
+  }
+}
